@@ -11,6 +11,6 @@ brew install agent-boundary-audit
 
 ## Links
 
-- CLI Guide: https://alexander-constanza.vercel.app/cli
-- API & MCP Docs: https://alexander-constanza.vercel.app/docs
+- CLI Guide: https://alexanderconstanza.com/cli
+- API & MCP Docs: https://alexanderconstanza.com/docs
 - Source Repository: https://github.com/alexander-constanza/agent-boundary-audit

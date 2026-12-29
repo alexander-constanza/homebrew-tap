@@ -1,6 +1,6 @@
 class AgentBoundaryAudit < Formula
   desc "Zero-dependency static security scanner for MCP servers and LLM eval variance"
-  homepage "https://alexander-constanza.vercel.app/cli"
+  homepage "https://alexanderconstanza.com/cli"
   url "https://github.com/alexander-constanza/agent-boundary-audit/archive/refs/tags/v1.0.0.tar.gz"
   sha256 "6a7fcdc3085e6ce4a77f34bf375583862024efe631eeb81907c7fc895d8a4804"
   license "MIT"
